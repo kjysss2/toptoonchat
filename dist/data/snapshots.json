@@ -57538,9 +57538,641 @@
         "chat_count": 1720609,
         "observed_items": 64
       }
+    },
+    {
+      "captured_at": "2026-12-09T06:19:03.182243Z",
+      "captured_kst": "2026-12-09 15:19 KST",
+      "items": [
+        {
+          "key": "content:143",
+          "kind": "content",
+          "id": 143,
+          "name": "11월 11일, 학생회실에서 기다릴게",
+          "url": "https://chat.toptoon.com/detail/content/143",
+          "view_count": 106542,
+          "chat_count": 8737
+        },
+        {
+          "key": "character:2",
+          "kind": "character",
+          "id": 2,
+          "name": "강수연",
+          "url": "https://chat.toptoon.com/detail/character/2",
+          "view_count": 540913,
+          "chat_count": 26431
+        },
+        {
+          "key": "content:5",
+          "kind": "content",
+          "id": 5,
+          "name": "건물마다 컨셉이 다름",
+          "url": "https://chat.toptoon.com/detail/content/5",
+          "view_count": 142826,
+          "chat_count": 11781
+        },
+        {
+          "key": "content:107",
+          "kind": "content",
+          "id": 107,
+          "name": "건물주 누나",
+          "url": "https://chat.toptoon.com/detail/content/107",
+          "view_count": 189354,
+          "chat_count": 11809
+        },
+        {
+          "key": "character:10000145",
+          "kind": "character",
+          "id": 10000145,
+          "name": "고수연",
+          "url": "https://chat.toptoon.com/detail/character/10000145",
+          "view_count": 42252,
+          "chat_count": 5901
+        },
+        {
+          "key": "character:258",
+          "kind": "character",
+          "id": 258,
+          "name": "고유미",
+          "url": "https://chat.toptoon.com/detail/character/258",
+          "view_count": 1871211,
+          "chat_count": 27360
+        },
+        {
+          "key": "character:154",
+          "kind": "character",
+          "id": 154,
+          "name": "곽도임",
+          "url": "https://chat.toptoon.com/detail/character/154",
+          "view_count": 541777,
+          "chat_count": 16318
+        },
+        {
+          "key": "character:10000168",
+          "kind": "character",
+          "id": 10000168,
+          "name": "권혜수",
+          "url": "https://chat.toptoon.com/detail/character/10000168",
+          "view_count": 12274,
+          "chat_count": 1998
+        },
+        {
+          "key": "character:10000157",
+          "kind": "character",
+          "id": 10000157,
+          "name": "길지연",
+          "url": "https://chat.toptoon.com/detail/character/10000157",
+          "view_count": 18713,
+          "chat_count": 2453
+        },
+        {
+          "key": "character:71",
+          "kind": "character",
+          "id": 71,
+          "name": "김가을",
+          "url": "https://chat.toptoon.com/detail/character/71",
+          "view_count": 2338537,
+          "chat_count": 39198
+        },
+        {
+          "key": "character:133",
+          "kind": "character",
+          "id": 133,
+          "name": "김고은",
+          "url": "https://chat.toptoon.com/detail/character/133",
+          "view_count": 5801606,
+          "chat_count": 50608
+        },
+        {
+          "key": "character:306",
+          "kind": "character",
+          "id": 306,
+          "name": "김은주",
+          "url": "https://chat.toptoon.com/detail/character/306",
+          "view_count": 196096,
+          "chat_count": 10876
+        },
+        {
+          "key": "content:151",
+          "kind": "content",
+          "id": 151,
+          "name": "내 여자친구는 이미 조교완료 되었다",
+          "url": "https://chat.toptoon.com/detail/content/151",
+          "view_count": 135706,
+          "chat_count": 9210
+        },
+        {
+          "key": "content:165",
+          "kind": "content",
+          "id": 165,
+          "name": "내 여친은 쌍둥이입니다",
+          "url": "https://chat.toptoon.com/detail/content/165",
+          "view_count": 51657,
+          "chat_count": 2794
+        },
+        {
+          "key": "character:262",
+          "kind": "character",
+          "id": 262,
+          "name": "도예은",
+          "url": "https://chat.toptoon.com/detail/character/262",
+          "view_count": 573771,
+          "chat_count": 23595
+        },
+        {
+          "key": "content:108",
+          "kind": "content",
+          "id": 108,
+          "name": "동아리",
+          "url": "https://chat.toptoon.com/detail/content/108",
+          "view_count": 137849,
+          "chat_count": 10246
+        },
+        {
+          "key": "character:10000131",
+          "kind": "character",
+          "id": 10000131,
+          "name": "민서",
+          "url": "https://chat.toptoon.com/detail/character/10000131",
+          "view_count": 67293,
+          "chat_count": 5826
+        },
+        {
+          "key": "character:70",
+          "kind": "character",
+          "id": 70,
+          "name": "박다영",
+          "url": "https://chat.toptoon.com/detail/character/70",
+          "view_count": 961098,
+          "chat_count": 44939
+        },
+        {
+          "key": "character:249",
+          "kind": "character",
+          "id": 249,
+          "name": "박유미",
+          "url": "https://chat.toptoon.com/detail/character/249",
+          "view_count": 318618,
+          "chat_count": 19869
+        },
+        {
+          "key": "character:118",
+          "kind": "character",
+          "id": 118,
+          "name": "박채원",
+          "url": "https://chat.toptoon.com/detail/character/118",
+          "view_count": 2152171,
+          "chat_count": 49641
+        },
+        {
+          "key": "character:76",
+          "kind": "character",
+          "id": 76,
+          "name": "배현주",
+          "url": "https://chat.toptoon.com/detail/character/76",
+          "view_count": 1545104,
+          "chat_count": 34570
+        },
+        {
+          "key": "character:177",
+          "kind": "character",
+          "id": 177,
+          "name": "백가인",
+          "url": "https://chat.toptoon.com/detail/character/177",
+          "view_count": 417631,
+          "chat_count": 23840
+        },
+        {
+          "key": "content:115",
+          "kind": "content",
+          "id": 115,
+          "name": "빵녀",
+          "url": "https://chat.toptoon.com/detail/content/115",
+          "view_count": 281712,
+          "chat_count": 10926
+        },
+        {
+          "key": "character:73",
+          "kind": "character",
+          "id": 73,
+          "name": "서나리",
+          "url": "https://chat.toptoon.com/detail/character/73",
+          "view_count": 1466812,
+          "chat_count": 44114
+        },
+        {
+          "key": "character:170",
+          "kind": "character",
+          "id": 170,
+          "name": "서도연",
+          "url": "https://chat.toptoon.com/detail/character/170",
+          "view_count": 502141,
+          "chat_count": 20662
+        },
+        {
+          "key": "character:77",
+          "kind": "character",
+          "id": 77,
+          "name": "서미나",
+          "url": "https://chat.toptoon.com/detail/character/77",
+          "view_count": 342151,
+          "chat_count": 17496
+        },
+        {
+          "key": "character:119",
+          "kind": "character",
+          "id": 119,
+          "name": "서민희",
+          "url": "https://chat.toptoon.com/detail/character/119",
+          "view_count": 1018461,
+          "chat_count": 31538
+        },
+        {
+          "key": "character:10000156",
+          "kind": "character",
+          "id": 10000156,
+          "name": "서하담",
+          "url": "https://chat.toptoon.com/detail/character/10000156",
+          "view_count": 8801,
+          "chat_count": 2230
+        },
+        {
+          "key": "character:260",
+          "kind": "character",
+          "id": 260,
+          "name": "서혜정",
+          "url": "https://chat.toptoon.com/detail/character/260",
+          "view_count": 90811,
+          "chat_count": 6498
+        },
+        {
+          "key": "content:168",
+          "kind": "content",
+          "id": 168,
+          "name": "세트업",
+          "url": "https://chat.toptoon.com/detail/content/168",
+          "view_count": 46799,
+          "chat_count": 4553
+        },
+        {
+          "key": "character:1",
+          "kind": "character",
+          "id": 1,
+          "name": "신아영",
+          "url": "https://chat.toptoon.com/detail/character/1",
+          "view_count": 6477151,
+          "chat_count": 187076
+        },
+        {
+          "key": "content:131",
+          "kind": "content",
+          "id": 131,
+          "name": "아이돌 매니저의 일지",
+          "url": "https://chat.toptoon.com/detail/content/131",
+          "view_count": 1470741,
+          "chat_count": 18554
+        },
+        {
+          "key": "content:114",
+          "kind": "content",
+          "id": 114,
+          "name": "아줌마는 SOLO",
+          "url": "https://chat.toptoon.com/detail/content/114",
+          "view_count": 270574,
+          "chat_count": 17899
+        },
+        {
+          "key": "character:10000185",
+          "kind": "character",
+          "id": 10000185,
+          "name": "안미정",
+          "url": "https://chat.toptoon.com/detail/character/10000185",
+          "view_count": 8338,
+          "chat_count": 2217
+        },
+        {
+          "key": "character:139",
+          "kind": "character",
+          "id": 139,
+          "name": "엄자영",
+          "url": "https://chat.toptoon.com/detail/character/139",
+          "view_count": 475953,
+          "chat_count": 20130
+        },
+        {
+          "key": "content:122",
+          "kind": "content",
+          "id": 122,
+          "name": "여사친은 SOLO",
+          "url": "https://chat.toptoon.com/detail/content/122",
+          "view_count": 267676,
+          "chat_count": 15498
+        },
+        {
+          "key": "character:284",
+          "kind": "character",
+          "id": 284,
+          "name": "오유리",
+          "url": "https://chat.toptoon.com/detail/character/284",
+          "view_count": 1244518,
+          "chat_count": 19909
+        },
+        {
+          "key": "character:78",
+          "kind": "character",
+          "id": 78,
+          "name": "유세하",
+          "url": "https://chat.toptoon.com/detail/character/78",
+          "view_count": 446390,
+          "chat_count": 19317
+        },
+        {
+          "key": "character:62",
+          "kind": "character",
+          "id": 62,
+          "name": "유은희",
+          "url": "https://chat.toptoon.com/detail/character/62",
+          "view_count": 534116,
+          "chat_count": 18791
+        },
+        {
+          "key": "character:229",
+          "kind": "character",
+          "id": 229,
+          "name": "유정원",
+          "url": "https://chat.toptoon.com/detail/character/229",
+          "view_count": 313330,
+          "chat_count": 19261
+        },
+        {
+          "key": "character:8",
+          "kind": "character",
+          "id": 8,
+          "name": "윤혜윤",
+          "url": "https://chat.toptoon.com/detail/character/8",
+          "view_count": 591586,
+          "chat_count": 30336
+        },
+        {
+          "key": "character:129",
+          "kind": "character",
+          "id": 129,
+          "name": "은혜",
+          "url": "https://chat.toptoon.com/detail/character/129",
+          "view_count": 2383674,
+          "chat_count": 44871
+        },
+        {
+          "key": "content:142",
+          "kind": "content",
+          "id": 142,
+          "name": "음담패설",
+          "url": "https://chat.toptoon.com/detail/content/142",
+          "view_count": 117035,
+          "chat_count": 12788
+        },
+        {
+          "key": "content:148",
+          "kind": "content",
+          "id": 148,
+          "name": "음란노트에 적는대로",
+          "url": "https://chat.toptoon.com/detail/content/148",
+          "view_count": 103729,
+          "chat_count": 8824
+        },
+        {
+          "key": "character:10000124",
+          "kind": "character",
+          "id": 10000124,
+          "name": "이다은",
+          "url": "https://chat.toptoon.com/detail/character/10000124",
+          "view_count": 54721,
+          "chat_count": 6779
+        },
+        {
+          "key": "character:226",
+          "kind": "character",
+          "id": 226,
+          "name": "이미예",
+          "url": "https://chat.toptoon.com/detail/character/226",
+          "view_count": 217209,
+          "chat_count": 10718
+        },
+        {
+          "key": "character:240",
+          "kind": "character",
+          "id": 240,
+          "name": "이소희",
+          "url": "https://chat.toptoon.com/detail/character/240",
+          "view_count": 304833,
+          "chat_count": 17519
+        },
+        {
+          "key": "character:10000146",
+          "kind": "character",
+          "id": 10000146,
+          "name": "이수아",
+          "url": "https://chat.toptoon.com/detail/character/10000146",
+          "view_count": 3257,
+          "chat_count": 406
+        },
+        {
+          "key": "character:72",
+          "kind": "character",
+          "id": 72,
+          "name": "이예린",
+          "url": "https://chat.toptoon.com/detail/character/72",
+          "view_count": 1070242,
+          "chat_count": 37239
+        },
+        {
+          "key": "character:10000143",
+          "kind": "character",
+          "id": 10000143,
+          "name": "이유진",
+          "url": "https://chat.toptoon.com/detail/character/10000143",
+          "view_count": 113760,
+          "chat_count": 9603
+        },
+        {
+          "key": "character:182",
+          "kind": "character",
+          "id": 182,
+          "name": "이지연",
+          "url": "https://chat.toptoon.com/detail/character/182",
+          "view_count": 490874,
+          "chat_count": 21690
+        },
+        {
+          "key": "content:101",
+          "kind": "content",
+          "id": 101,
+          "name": "일진녀들과 무인도에서 살아남기",
+          "url": "https://chat.toptoon.com/detail/content/101",
+          "view_count": 111393,
+          "chat_count": 15441
+        },
+        {
+          "key": "character:100",
+          "kind": "character",
+          "id": 100,
+          "name": "장선영",
+          "url": "https://chat.toptoon.com/detail/character/100",
+          "view_count": 3294711,
+          "chat_count": 111884
+        },
+        {
+          "key": "character:132",
+          "kind": "character",
+          "id": 132,
+          "name": "정소은",
+          "url": "https://chat.toptoon.com/detail/character/132",
+          "view_count": 919007,
+          "chat_count": 43448
+        },
+        {
+          "key": "character:10000056",
+          "kind": "character",
+          "id": 10000056,
+          "name": "정은미",
+          "url": "https://chat.toptoon.com/detail/character/10000056",
+          "view_count": 52237,
+          "chat_count": 8023
+        },
+        {
+          "key": "character:221",
+          "kind": "character",
+          "id": 221,
+          "name": "정은애",
+          "url": "https://chat.toptoon.com/detail/character/221",
+          "view_count": 2295320,
+          "chat_count": 40837
+        },
+        {
+          "key": "character:99",
+          "kind": "character",
+          "id": 99,
+          "name": "조미경",
+          "url": "https://chat.toptoon.com/detail/character/99",
+          "view_count": 1108274,
+          "chat_count": 28688
+        },
+        {
+          "key": "character:10000161",
+          "kind": "character",
+          "id": 10000161,
+          "name": "조현주",
+          "url": "https://chat.toptoon.com/detail/character/10000161",
+          "view_count": 66195,
+          "chat_count": 3498
+        },
+        {
+          "key": "character:268",
+          "kind": "character",
+          "id": 268,
+          "name": "주서윤",
+          "url": "https://chat.toptoon.com/detail/character/268",
+          "view_count": 225525,
+          "chat_count": 13644
+        },
+        {
+          "key": "character:97",
+          "kind": "character",
+          "id": 97,
+          "name": "차수민",
+          "url": "https://chat.toptoon.com/detail/character/97",
+          "view_count": 2220859,
+          "chat_count": 48785
+        },
+        {
+          "key": "character:291",
+          "kind": "character",
+          "id": 291,
+          "name": "차진희",
+          "url": "https://chat.toptoon.com/detail/character/291",
+          "view_count": 655394,
+          "chat_count": 16522
+        },
+        {
+          "key": "character:10000123",
+          "kind": "character",
+          "id": 10000123,
+          "name": "최도희",
+          "url": "https://chat.toptoon.com/detail/character/10000123",
+          "view_count": 52228,
+          "chat_count": 5033
+        },
+        {
+          "key": "character:508",
+          "kind": "character",
+          "id": 508,
+          "name": "최아영",
+          "url": "https://chat.toptoon.com/detail/character/508",
+          "view_count": 279065,
+          "chat_count": 16429
+        },
+        {
+          "key": "character:61",
+          "kind": "character",
+          "id": 61,
+          "name": "한나리",
+          "url": "https://chat.toptoon.com/detail/character/61",
+          "view_count": 6218677,
+          "chat_count": 158818
+        },
+        {
+          "key": "character:10000095",
+          "kind": "character",
+          "id": 10000095,
+          "name": "한서하",
+          "url": "https://chat.toptoon.com/detail/character/10000095",
+          "view_count": 301953,
+          "chat_count": 7234
+        },
+        {
+          "key": "character:93",
+          "kind": "character",
+          "id": 93,
+          "name": "한수진",
+          "url": "https://chat.toptoon.com/detail/character/93",
+          "view_count": 1835730,
+          "chat_count": 35575
+        },
+        {
+          "key": "character:314",
+          "kind": "character",
+          "id": 314,
+          "name": "한유라",
+          "url": "https://chat.toptoon.com/detail/character/314",
+          "view_count": 868105,
+          "chat_count": 29948
+        },
+        {
+          "key": "character:38",
+          "kind": "character",
+          "id": 38,
+          "name": "한채아",
+          "url": "https://chat.toptoon.com/detail/character/38",
+          "view_count": 715413,
+          "chat_count": 18909
+        },
+        {
+          "key": "character:248",
+          "kind": "character",
+          "id": 248,
+          "name": "홍단비",
+          "url": "https://chat.toptoon.com/detail/character/248",
+          "view_count": 332279,
+          "chat_count": 18951
+        }
+      ],
+      "totals": {
+        "view_count": 60432759,
+        "chat_count": 1737109,
+        "observed_items": 69
+      }
     }
   ],
-  "updated_at": "2026-12-08T07:23:10.832044Z",
+  "updated_at": "2026-12-09T06:19:03.182243Z",
   "market": "kr",
   "tracker_totals": [
     {
