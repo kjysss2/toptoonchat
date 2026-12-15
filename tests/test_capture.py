@@ -21,10 +21,18 @@ def snapshot(timestamp):
 
 
 class CaptureSafeguardsTest(unittest.TestCase):
-    def test_before_morning_waits_but_seven_is_due(self):
+    def test_before_morning_recovers_missing_previous_checkpoint(self):
         history = {"snapshots": []}
-        self.assertFalse(scraper.capture_due(history, at("2026-09-10T06:59:59+09:00")))
+        self.assertTrue(scraper.capture_due(history, at("2026-09-10T06:59:59+09:00")))
         self.assertTrue(scraper.capture_due(history, at("2026-09-10T07:00:00+09:00")))
+
+    def test_delayed_run_after_midnight_skips_if_previous_checkpoint_was_captured(self):
+        history = {"snapshots": [snapshot("2026-09-09T07:01:00+09:00")]}
+        self.assertFalse(scraper.capture_due(history, at("2026-09-10T01:38:00+09:00")))
+
+    def test_delayed_run_after_midnight_captures_if_previous_checkpoint_was_missed(self):
+        history = {"snapshots": [snapshot("2026-09-08T07:01:00+09:00")]}
+        self.assertTrue(scraper.capture_due(history, at("2026-09-10T01:38:00+09:00")))
 
     def test_late_schedule_keeps_first_morning_snapshot(self):
         history = {"snapshots": [snapshot("2026-09-09T22:01:00Z")]}

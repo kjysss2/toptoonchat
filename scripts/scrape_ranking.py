@@ -138,10 +138,15 @@ def local_date(timestamp: str) -> str:
     return datetime.fromisoformat(timestamp.replace("Z", "+00:00")).astimezone(KST).date().isoformat()
 
 def capture_due(history: dict[str, Any], now: datetime) -> bool:
-    """Keep the first valid capture after 07:00 KST, even if cron runs late."""
+    """Capture once after the most recent 07:00 KST checkpoint.
+
+    GitHub can delay a scheduled run across local midnight.  Before 07:00,
+    the latest completed checkpoint is therefore yesterday at 07:00, not
+    today's still-future checkpoint.
+    """
     morning = now.astimezone(KST).replace(hour=7, minute=0, second=0, microsecond=0)
     if now < morning:
-        return False
+        morning -= timedelta(days=1)
     for snapshot in history["snapshots"]:
         captured = datetime.fromisoformat(snapshot["captured_at"].replace("Z", "+00:00"))
         items = snapshot.get("items", [])
@@ -170,7 +175,7 @@ def write_history(history: dict[str, Any], items: list[dict[str, Any]], *, now: 
 
 def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--force", action="store_true", help="Capture now even before 07:00 KST or after today's successful capture")
+    parser.add_argument("--force", action="store_true", help="Capture now even after the most recent 07:00 KST checkpoint was already captured")
     parser.add_argument("--market", choices=("all", *SITES), default="all", help="Market to capture (default: all configured markets)")
     args = parser.parse_args(argv)
     markets = SITES if args.market == "all" else (args.market,)
@@ -180,7 +185,7 @@ def main(argv: list[str] | None = None) -> int:
         try:
             history = load_history(market)
             if not args.force and not capture_due(history, datetime.now(timezone.utc)):
-                print(f"{config['label']} capture skipped: before 07:00 KST or today's morning snapshot already exists.")
+                print(f"{config['label']} capture skipped: the most recent 07:00 KST checkpoint already exists.")
                 continue
             snapshot = write_history(history, capture_items(market), market=market)
         except Exception as error:
