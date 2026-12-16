@@ -28,9 +28,6 @@ jobs:
     env:
       # A legacy .pyc is tracked; tests must not dirty the checkout before rebase.
       PYTHONDONTWRITEBYTECODE: "1"
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
     runs-on: ubuntu-latest
     timeout-minutes: 15
     steps:
@@ -79,10 +76,22 @@ jobs:
         uses: actions/upload-pages-artifact@v3
         with:
           path: dist
-      - name: Deploy refreshed dashboard
-        id: deployment
-        uses: actions/deploy-pages@v4
       - name: Report direct capture failure
         if: always() && steps.capture.outcome == 'failure'
         run: exit 1
+
+  deploy:
+    # Keeping deployment in a separate job gives GitHub's artifact API time to
+    # register the Pages upload before deploy-pages tries to retrieve it.
+    needs: capture
+    if: always() && needs.capture.result == 'success'
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Deploy refreshed dashboard
+        id: deployment
+        uses: actions/deploy-pages@v4
 
