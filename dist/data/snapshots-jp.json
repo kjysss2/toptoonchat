@@ -66288,9 +66288,758 @@
         "chat_count": 623207,
         "observed_items": 82
       }
+    },
+    {
+      "captured_at": "2026-12-22T03:04:58.712053Z",
+      "captured_kst": "2026-12-22 12:04 KST",
+      "items": [
+        {
+          "key": "content:138",
+          "kind": "content",
+          "id": 138,
+          "name": "11月11日、学生会室で待ってるね♡",
+          "url": "https://chat.toptoon.jp/detail/content/138",
+          "view_count": 6057708,
+          "chat_count": 12132
+        },
+        {
+          "key": "content:127",
+          "kind": "content",
+          "id": 127,
+          "name": "S級ハンターも結婚がしたい",
+          "url": "https://chat.toptoon.jp/detail/content/127",
+          "view_count": 4489,
+          "chat_count": 831
+        },
+        {
+          "key": "content:113",
+          "kind": "content",
+          "id": 113,
+          "name": "おばさんはおひとり様",
+          "url": "https://chat.toptoon.jp/detail/content/113",
+          "view_count": 2396968,
+          "chat_count": 6790
+        },
+        {
+          "key": "content:125",
+          "kind": "content",
+          "id": 125,
+          "name": "どん底に落ちた美女たちとXXゲーム",
+          "url": "https://chat.toptoon.jp/detail/content/125",
+          "view_count": 9041,
+          "chat_count": 1560
+        },
+        {
+          "key": "content:162",
+          "kind": "content",
+          "id": 162,
+          "name": "ふしだらアタック",
+          "url": "https://chat.toptoon.jp/detail/content/162",
+          "view_count": 1723397,
+          "chat_count": 6712
+        },
+        {
+          "key": "content:110",
+          "kind": "content",
+          "id": 110,
+          "name": "もしも、一般常識がエッチな妄想みたいになっていたら",
+          "url": "https://chat.toptoon.jp/detail/content/110",
+          "view_count": 1412845,
+          "chat_count": 6648
+        },
+        {
+          "key": "content:149",
+          "kind": "content",
+          "id": 149,
+          "name": "アイドルマネージャーの裏活動日誌",
+          "url": "https://chat.toptoon.jp/detail/content/149",
+          "view_count": 1775219,
+          "chat_count": 15775
+        },
+        {
+          "key": "content:145",
+          "kind": "content",
+          "id": 145,
+          "name": "アカデミーに召喚された",
+          "url": "https://chat.toptoon.jp/detail/content/145",
+          "view_count": 5449,
+          "chat_count": 1108
+        },
+        {
+          "key": "character:10000135",
+          "kind": "character",
+          "id": 10000135,
+          "name": "アリアナ",
+          "url": "https://chat.toptoon.jp/detail/character/10000135",
+          "view_count": 3020,
+          "chat_count": 368
+        },
+        {
+          "key": "content:155",
+          "kind": "content",
+          "id": 155,
+          "name": "オワタ世界で俺だけ覚醒した",
+          "url": "https://chat.toptoon.jp/detail/content/155",
+          "view_count": 4177,
+          "chat_count": 899
+        },
+        {
+          "key": "content:158",
+          "kind": "content",
+          "id": 158,
+          "name": "ゲームの中の指揮官になった。",
+          "url": "https://chat.toptoon.jp/detail/content/158",
+          "view_count": 2488,
+          "chat_count": 528
+        },
+        {
+          "key": "character:10000124",
+          "kind": "character",
+          "id": 10000124,
+          "name": "ジウ",
+          "url": "https://chat.toptoon.jp/detail/character/10000124",
+          "view_count": 8899,
+          "chat_count": 1013
+        },
+        {
+          "key": "content:157",
+          "kind": "content",
+          "id": 157,
+          "name": "ジャングルでハーレムXサバイバル",
+          "url": "https://chat.toptoon.jp/detail/content/157",
+          "view_count": 2696,
+          "chat_count": 451
+        },
+        {
+          "key": "character:100",
+          "kind": "character",
+          "id": 100,
+          "name": "ジャン・ソニョン",
+          "url": "https://chat.toptoon.jp/detail/character/100",
+          "view_count": 56906,
+          "chat_count": 2571
+        },
+        {
+          "key": "content:114",
+          "kind": "content",
+          "id": 114,
+          "name": "ド天然お姉さんと、ひとつ屋根の下",
+          "url": "https://chat.toptoon.jp/detail/content/114",
+          "view_count": 1229663,
+          "chat_count": 5128
+        },
+        {
+          "key": "content:147",
+          "kind": "content",
+          "id": 147,
+          "name": "ハンター界の英霊召喚者",
+          "url": "https://chat.toptoon.jp/detail/content/147",
+          "view_count": 3427,
+          "chat_count": 796
+        },
+        {
+          "key": "character:317",
+          "kind": "character",
+          "id": 317,
+          "name": "ピオナ",
+          "url": "https://chat.toptoon.jp/detail/character/317",
+          "view_count": 45240,
+          "chat_count": 4368
+        },
+        {
+          "key": "content:144",
+          "kind": "content",
+          "id": 144,
+          "name": "ムショ女",
+          "url": "https://chat.toptoon.jp/detail/content/144",
+          "view_count": 3545255,
+          "chat_count": 5846
+        },
+        {
+          "key": "content:102",
+          "kind": "content",
+          "id": 102,
+          "name": "ヤンキー女子たちと無人島で生き残る",
+          "url": "https://chat.toptoon.jp/detail/content/102",
+          "view_count": 12177551,
+          "chat_count": 30556
+        },
+        {
+          "key": "character:10000114",
+          "kind": "character",
+          "id": 10000114,
+          "name": "ユンヒ",
+          "url": "https://chat.toptoon.jp/detail/character/10000114",
+          "view_count": 14376,
+          "chat_count": 1386
+        },
+        {
+          "key": "character:130",
+          "kind": "character",
+          "id": 130,
+          "name": "レイ",
+          "url": "https://chat.toptoon.jp/detail/character/130",
+          "view_count": 655676,
+          "chat_count": 6601
+        },
+        {
+          "key": "character:10000134",
+          "kind": "character",
+          "id": 10000134,
+          "name": "ロウェル",
+          "url": "https://chat.toptoon.jp/detail/character/10000134",
+          "view_count": 3166,
+          "chat_count": 369
+        },
+        {
+          "key": "character:1",
+          "kind": "character",
+          "id": 1,
+          "name": "下北愛梨",
+          "url": "https://chat.toptoon.jp/detail/character/1",
+          "view_count": 1154807,
+          "chat_count": 47409
+        },
+        {
+          "key": "character:10000039",
+          "kind": "character",
+          "id": 10000039,
+          "name": "中崎彩香",
+          "url": "https://chat.toptoon.jp/detail/character/10000039",
+          "view_count": 101354,
+          "chat_count": 5577
+        },
+        {
+          "key": "character:10000155",
+          "kind": "character",
+          "id": 10000155,
+          "name": "中野和美",
+          "url": "https://chat.toptoon.jp/detail/character/10000155",
+          "view_count": 3696,
+          "chat_count": 537
+        },
+        {
+          "key": "character:522",
+          "kind": "character",
+          "id": 522,
+          "name": "久保田美桜",
+          "url": "https://chat.toptoon.jp/detail/character/522",
+          "view_count": 3176359,
+          "chat_count": 5738
+        },
+        {
+          "key": "content:143",
+          "kind": "content",
+          "id": 143,
+          "name": "人妻調教管理局",
+          "url": "https://chat.toptoon.jp/detail/content/143",
+          "view_count": 5346,
+          "chat_count": 895
+        },
+        {
+          "key": "character:315",
+          "kind": "character",
+          "id": 315,
+          "name": "佐々木由紀",
+          "url": "https://chat.toptoon.jp/detail/character/315",
+          "view_count": 10851,
+          "chat_count": 1275
+        },
+        {
+          "key": "character:76",
+          "kind": "character",
+          "id": 76,
+          "name": "保坂白雪",
+          "url": "https://chat.toptoon.jp/detail/character/76",
+          "view_count": 215047,
+          "chat_count": 9097
+        },
+        {
+          "key": "content:134",
+          "kind": "content",
+          "id": 134,
+          "name": "俺の財産を狙う嫁たち",
+          "url": "https://chat.toptoon.jp/detail/content/134",
+          "view_count": 4845,
+          "chat_count": 683
+        },
+        {
+          "key": "content:150",
+          "kind": "content",
+          "id": 150,
+          "name": "俺は知らない彼女の顔",
+          "url": "https://chat.toptoon.jp/detail/content/150",
+          "view_count": 1854824,
+          "chat_count": 5413
+        },
+        {
+          "key": "character:182",
+          "kind": "character",
+          "id": 182,
+          "name": "倖田梓",
+          "url": "https://chat.toptoon.jp/detail/character/182",
+          "view_count": 778712,
+          "chat_count": 4028
+        },
+        {
+          "key": "content:126",
+          "kind": "content",
+          "id": 126,
+          "name": "写真サークルの催眠射精",
+          "url": "https://chat.toptoon.jp/detail/content/126",
+          "view_count": 4719,
+          "chat_count": 789
+        },
+        {
+          "key": "content:154",
+          "kind": "content",
+          "id": 154,
+          "name": "勇者パーティから追放された",
+          "url": "https://chat.toptoon.jp/detail/content/154",
+          "view_count": 4630,
+          "chat_count": 1094
+        },
+        {
+          "key": "character:70",
+          "kind": "character",
+          "id": 70,
+          "name": "坂口美帆",
+          "url": "https://chat.toptoon.jp/detail/character/70",
+          "view_count": 38638,
+          "chat_count": 2697
+        },
+        {
+          "key": "character:134",
+          "kind": "character",
+          "id": 134,
+          "name": "城戸さくら",
+          "url": "https://chat.toptoon.jp/detail/character/134",
+          "view_count": 119567,
+          "chat_count": 4427
+        },
+        {
+          "key": "character:253",
+          "kind": "character",
+          "id": 253,
+          "name": "堤さゆり",
+          "url": "https://chat.toptoon.jp/detail/character/253",
+          "view_count": 96748,
+          "chat_count": 5228
+        },
+        {
+          "key": "content:123",
+          "kind": "content",
+          "id": 123,
+          "name": "外神が書いた魔導書を拾った",
+          "url": "https://chat.toptoon.jp/detail/content/123",
+          "view_count": 3404,
+          "chat_count": 745
+        },
+        {
+          "key": "content:132",
+          "kind": "content",
+          "id": 132,
+          "name": "娼婦街に堕ちた王女",
+          "url": "https://chat.toptoon.jp/detail/content/132",
+          "view_count": 4786,
+          "chat_count": 1043
+        },
+        {
+          "key": "character:10000080",
+          "kind": "character",
+          "id": 10000080,
+          "name": "山岸夏美",
+          "url": "https://chat.toptoon.jp/detail/character/10000080",
+          "view_count": 2949,
+          "chat_count": 336
+        },
+        {
+          "key": "character:97",
+          "kind": "character",
+          "id": 97,
+          "name": "島田美里",
+          "url": "https://chat.toptoon.jp/detail/character/97",
+          "view_count": 144373,
+          "chat_count": 6692
+        },
+        {
+          "key": "character:10000121",
+          "kind": "character",
+          "id": 10000121,
+          "name": "平野陽香",
+          "url": "https://chat.toptoon.jp/detail/character/10000121",
+          "view_count": 296695,
+          "chat_count": 1517
+        },
+        {
+          "key": "character:129",
+          "kind": "character",
+          "id": 129,
+          "name": "恩田恵奈",
+          "url": "https://chat.toptoon.jp/detail/character/129",
+          "view_count": 82080,
+          "chat_count": 4978
+        },
+        {
+          "key": "character:71",
+          "kind": "character",
+          "id": 71,
+          "name": "斉藤りいな",
+          "url": "https://chat.toptoon.jp/detail/character/71",
+          "view_count": 60575,
+          "chat_count": 3546
+        },
+        {
+          "key": "character:226",
+          "kind": "character",
+          "id": 226,
+          "name": "新家美絵",
+          "url": "https://chat.toptoon.jp/detail/character/226",
+          "view_count": 67769,
+          "chat_count": 2732
+        },
+        {
+          "key": "character:176",
+          "kind": "character",
+          "id": 176,
+          "name": "春川霞",
+          "url": "https://chat.toptoon.jp/detail/character/176",
+          "view_count": 1193817,
+          "chat_count": 6018
+        },
+        {
+          "key": "character:10000140",
+          "kind": "character",
+          "id": 10000140,
+          "name": "曽田和華",
+          "url": "https://chat.toptoon.jp/detail/character/10000140",
+          "view_count": 1423154,
+          "chat_count": 6453
+        },
+        {
+          "key": "character:229",
+          "kind": "character",
+          "id": 229,
+          "name": "木村多恵",
+          "url": "https://chat.toptoon.jp/detail/character/229",
+          "view_count": 5057853,
+          "chat_count": 10137
+        },
+        {
+          "key": "character:258",
+          "kind": "character",
+          "id": 258,
+          "name": "板野由美",
+          "url": "https://chat.toptoon.jp/detail/character/258",
+          "view_count": 18071735,
+          "chat_count": 17840
+        },
+        {
+          "key": "character:177",
+          "kind": "character",
+          "id": 177,
+          "name": "栗原愛里",
+          "url": "https://chat.toptoon.jp/detail/character/177",
+          "view_count": 38453,
+          "chat_count": 4210
+        },
+        {
+          "key": "character:249",
+          "kind": "character",
+          "id": 249,
+          "name": "桐生凪咲",
+          "url": "https://chat.toptoon.jp/detail/character/249",
+          "view_count": 592147,
+          "chat_count": 4071
+        },
+        {
+          "key": "character:60",
+          "kind": "character",
+          "id": 60,
+          "name": "橋本美優",
+          "url": "https://chat.toptoon.jp/detail/character/60",
+          "view_count": 111412,
+          "chat_count": 7755
+        },
+        {
+          "key": "character:38",
+          "kind": "character",
+          "id": 38,
+          "name": "橋本美華",
+          "url": "https://chat.toptoon.jp/detail/character/38",
+          "view_count": 11058469,
+          "chat_count": 25696
+        },
+        {
+          "key": "content:148",
+          "kind": "content",
+          "id": 148,
+          "name": "水が溢れちゃって",
+          "url": "https://chat.toptoon.jp/detail/content/148",
+          "view_count": 13637,
+          "chat_count": 2704
+        },
+        {
+          "key": "character:61",
+          "kind": "character",
+          "id": 61,
+          "name": "池上朱里",
+          "url": "https://chat.toptoon.jp/detail/character/61",
+          "view_count": 1385161,
+          "chat_count": 9473
+        },
+        {
+          "key": "content:146",
+          "kind": "content",
+          "id": 146,
+          "name": "没落した領主の女たち",
+          "url": "https://chat.toptoon.jp/detail/content/146",
+          "view_count": 5367,
+          "chat_count": 972
+        },
+        {
+          "key": "character:290",
+          "kind": "character",
+          "id": 290,
+          "name": "浅田由麻",
+          "url": "https://chat.toptoon.jp/detail/character/290",
+          "view_count": 49804,
+          "chat_count": 4194
+        },
+        {
+          "key": "content:156",
+          "kind": "content",
+          "id": 156,
+          "name": "淫猥ノートに書けば叶うエッチな願望",
+          "url": "https://chat.toptoon.jp/detail/content/156",
+          "view_count": 439747,
+          "chat_count": 4782
+        },
+        {
+          "key": "character:78",
+          "kind": "character",
+          "id": 78,
+          "name": "渡辺りん",
+          "url": "https://chat.toptoon.jp/detail/character/78",
+          "view_count": 132081,
+          "chat_count": 9152
+        },
+        {
+          "key": "character:10000136",
+          "kind": "character",
+          "id": 10000136,
+          "name": "湯山花梨",
+          "url": "https://chat.toptoon.jp/detail/character/10000136",
+          "view_count": 4727,
+          "chat_count": 951
+        },
+        {
+          "key": "content:151",
+          "kind": "content",
+          "id": 151,
+          "name": "猥談をきかせてよ",
+          "url": "https://chat.toptoon.jp/detail/content/151",
+          "view_count": 1917700,
+          "chat_count": 3675
+        },
+        {
+          "key": "character:10000104",
+          "kind": "character",
+          "id": 10000104,
+          "name": "田中小夜",
+          "url": "https://chat.toptoon.jp/detail/character/10000104",
+          "view_count": 8736,
+          "chat_count": 1853
+        },
+        {
+          "key": "content:139",
+          "kind": "content",
+          "id": 139,
+          "name": "異種族アカデミー壊し",
+          "url": "https://chat.toptoon.jp/detail/content/139",
+          "view_count": 5382,
+          "chat_count": 1317
+        },
+        {
+          "key": "character:162",
+          "kind": "character",
+          "id": 162,
+          "name": "白石祐里",
+          "url": "https://chat.toptoon.jp/detail/character/162",
+          "view_count": 99614,
+          "chat_count": 5693
+        },
+        {
+          "key": "character:133",
+          "kind": "character",
+          "id": 133,
+          "name": "矢野 栄子",
+          "url": "https://chat.toptoon.jp/detail/character/133",
+          "view_count": 27781482,
+          "chat_count": 105883
+        },
+        {
+          "key": "character:10000111",
+          "kind": "character",
+          "id": 10000111,
+          "name": "神木唯",
+          "url": "https://chat.toptoon.jp/detail/character/10000111",
+          "view_count": 11372,
+          "chat_count": 2418
+        },
+        {
+          "key": "character:2",
+          "kind": "character",
+          "id": 2,
+          "name": "稲場理子",
+          "url": "https://chat.toptoon.jp/detail/character/2",
+          "view_count": 50390,
+          "chat_count": 2889
+        },
+        {
+          "key": "character:291",
+          "kind": "character",
+          "id": 291,
+          "name": "竹田千夏",
+          "url": "https://chat.toptoon.jp/detail/character/291",
+          "view_count": 13423641,
+          "chat_count": 23230
+        },
+        {
+          "key": "character:329",
+          "kind": "character",
+          "id": 329,
+          "name": "竿田真由美",
+          "url": "https://chat.toptoon.jp/detail/character/329",
+          "view_count": 2414542,
+          "chat_count": 10879
+        },
+        {
+          "key": "character:221",
+          "kind": "character",
+          "id": 221,
+          "name": "結城真理子",
+          "url": "https://chat.toptoon.jp/detail/character/221",
+          "view_count": 6920732,
+          "chat_count": 8168
+        },
+        {
+          "key": "character:10000153",
+          "kind": "character",
+          "id": 10000153,
+          "name": "花岡美貴",
+          "url": "https://chat.toptoon.jp/detail/character/10000153",
+          "view_count": 2896,
+          "chat_count": 368
+        },
+        {
+          "key": "character:240",
+          "kind": "character",
+          "id": 240,
+          "name": "菅野真美",
+          "url": "https://chat.toptoon.jp/detail/character/240",
+          "view_count": 1393748,
+          "chat_count": 3224
+        },
+        {
+          "key": "character:10000041",
+          "kind": "character",
+          "id": 10000041,
+          "name": "萱沼亜紀子",
+          "url": "https://chat.toptoon.jp/detail/character/10000041",
+          "view_count": 1876441,
+          "chat_count": 3216
+        },
+        {
+          "key": "character:119",
+          "kind": "character",
+          "id": 119,
+          "name": "藤田瑠華",
+          "url": "https://chat.toptoon.jp/detail/character/119",
+          "view_count": 44497,
+          "chat_count": 3167
+        },
+        {
+          "key": "character:297",
+          "kind": "character",
+          "id": 297,
+          "name": "西本美幸",
+          "url": "https://chat.toptoon.jp/detail/character/297",
+          "view_count": 22756752,
+          "chat_count": 29662
+        },
+        {
+          "key": "character:265",
+          "kind": "character",
+          "id": 265,
+          "name": "西村美嘉",
+          "url": "https://chat.toptoon.jp/detail/character/265",
+          "view_count": 15167207,
+          "chat_count": 20926
+        },
+        {
+          "key": "character:77",
+          "kind": "character",
+          "id": 77,
+          "name": "西沢みな",
+          "url": "https://chat.toptoon.jp/detail/character/77",
+          "view_count": 399831,
+          "chat_count": 9095
+        },
+        {
+          "key": "character:8",
+          "kind": "character",
+          "id": 8,
+          "name": "近藤結花",
+          "url": "https://chat.toptoon.jp/detail/character/8",
+          "view_count": 513363,
+          "chat_count": 8936
+        },
+        {
+          "key": "character:10000029",
+          "kind": "character",
+          "id": 10000029,
+          "name": "酒井純子",
+          "url": "https://chat.toptoon.jp/detail/character/10000029",
+          "view_count": 19196,
+          "chat_count": 2318
+        },
+        {
+          "key": "character:256",
+          "kind": "character",
+          "id": 256,
+          "name": "飯村香澄",
+          "url": "https://chat.toptoon.jp/detail/character/256",
+          "view_count": 35818778,
+          "chat_count": 23037
+        },
+        {
+          "key": "character:293",
+          "kind": "character",
+          "id": 293,
+          "name": "高橋夕里",
+          "url": "https://chat.toptoon.jp/detail/character/293",
+          "view_count": 5054908,
+          "chat_count": 11813
+        },
+        {
+          "key": "character:139",
+          "kind": "character",
+          "id": 139,
+          "name": "高橋真美",
+          "url": "https://chat.toptoon.jp/detail/character/139",
+          "view_count": 300784,
+          "chat_count": 4373
+        }
+      ],
+      "totals": {
+        "view_count": 214929986,
+        "chat_count": 629460,
+        "observed_items": 82
+      }
     }
   ],
-  "updated_at": "2026-12-21T00:58:47.650644Z",
+  "updated_at": "2026-12-22T03:04:58.712053Z",
   "tracker_totals": [
     {
       "captured_at": "2026-08-22T12:00:00+09:00",
