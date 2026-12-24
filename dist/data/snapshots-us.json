@@ -56977,9 +56977,488 @@
         "chat_count": 1631,
         "observed_items": 73
       }
+    },
+    {
+      "captured_at": "2026-12-24T02:09:04.094832Z",
+      "captured_kst": "2026-12-24 11:09 KST",
+      "items": [
+        {
+          "key": "content:158",
+          "kind": "content",
+          "id": 158,
+          "name": "A Capitalist's Harem",
+          "url": "https://chat.global.toptoon.com/detail/content/158",
+          "view_count": 743,
+          "chat_count": 141
+        },
+        {
+          "key": "character:508",
+          "kind": "character",
+          "id": 508,
+          "name": "Ah-yeong Choi",
+          "url": "https://chat.global.toptoon.com/detail/character/508",
+          "view_count": 133,
+          "chat_count": 1
+        },
+        {
+          "key": "character:1",
+          "kind": "character",
+          "id": 1,
+          "name": "Ah-yeong Shin",
+          "url": "https://chat.global.toptoon.com/detail/character/1",
+          "view_count": 1702,
+          "chat_count": 1
+        },
+        {
+          "key": "character:10000110",
+          "kind": "character",
+          "id": 10000110,
+          "name": "Amakawa Sora",
+          "url": "https://chat.global.toptoon.com/detail/character/10000110",
+          "view_count": 957,
+          "chat_count": 124
+        },
+        {
+          "key": "character:139",
+          "kind": "character",
+          "id": 139,
+          "name": "Celine Eom",
+          "url": "https://chat.global.toptoon.com/detail/character/139",
+          "view_count": 505,
+          "chat_count": 26
+        },
+        {
+          "key": "character:10000161",
+          "kind": "character",
+          "id": 10000161,
+          "name": "Chloe Jo",
+          "url": "https://chat.global.toptoon.com/detail/character/10000161",
+          "view_count": 904,
+          "chat_count": 190
+        },
+        {
+          "key": "content:142",
+          "kind": "content",
+          "id": 142,
+          "name": "Dirty Confessions",
+          "url": "https://chat.global.toptoon.com/detail/content/142",
+          "view_count": 346,
+          "chat_count": 6
+        },
+        {
+          "key": "character:170",
+          "kind": "character",
+          "id": 170,
+          "name": "Do-yeon Seo",
+          "url": "https://chat.global.toptoon.com/detail/character/170",
+          "view_count": 193,
+          "chat_count": 1
+        },
+        {
+          "key": "character:221",
+          "kind": "character",
+          "id": 221,
+          "name": "Eun-ae Cha",
+          "url": "https://chat.global.toptoon.com/detail/character/221",
+          "view_count": 4062,
+          "chat_count": 59
+        },
+        {
+          "key": "character:177",
+          "kind": "character",
+          "id": 177,
+          "name": "Ga-in Baik",
+          "url": "https://chat.global.toptoon.com/detail/character/177",
+          "view_count": 337,
+          "chat_count": 2
+        },
+        {
+          "key": "character:133",
+          "kind": "character",
+          "id": 133,
+          "name": "Grace Kim",
+          "url": "https://chat.global.toptoon.com/detail/character/133",
+          "view_count": 2562,
+          "chat_count": 13
+        },
+        {
+          "key": "character:10000156",
+          "kind": "character",
+          "id": 10000156,
+          "name": "Ha-dam Seo",
+          "url": "https://chat.global.toptoon.com/detail/character/10000156",
+          "view_count": 411,
+          "chat_count": 100
+        },
+        {
+          "key": "character:10000155",
+          "kind": "character",
+          "id": 10000155,
+          "name": "Hae-mi",
+          "url": "https://chat.global.toptoon.com/detail/character/10000155",
+          "view_count": 527,
+          "chat_count": 88
+        },
+        {
+          "key": "character:10000083",
+          "kind": "character",
+          "id": 10000083,
+          "name": "Hailey Lee",
+          "url": "https://chat.global.toptoon.com/detail/character/10000083",
+          "view_count": 692,
+          "chat_count": 112
+        },
+        {
+          "key": "character:260",
+          "kind": "character",
+          "id": 260,
+          "name": "Hye-jeong Seo",
+          "url": "https://chat.global.toptoon.com/detail/character/260",
+          "view_count": 109,
+          "chat_count": 2
+        },
+        {
+          "key": "character:10000195",
+          "kind": "character",
+          "id": 10000195,
+          "name": "Hye-seon Choi",
+          "url": "https://chat.global.toptoon.com/detail/character/10000195",
+          "view_count": 425,
+          "chat_count": 73
+        },
+        {
+          "key": "character:10000168",
+          "kind": "character",
+          "id": 10000168,
+          "name": "Hye-su Kwon",
+          "url": "https://chat.global.toptoon.com/detail/character/10000168",
+          "view_count": 593,
+          "chat_count": 131
+        },
+        {
+          "key": "character:76",
+          "kind": "character",
+          "id": 76,
+          "name": "Hyun-joo Bae",
+          "url": "https://chat.global.toptoon.com/detail/character/76",
+          "view_count": 458,
+          "chat_count": 1
+        },
+        {
+          "key": "character:286",
+          "kind": "character",
+          "id": 286,
+          "name": "Jane Kim",
+          "url": "https://chat.global.toptoon.com/detail/character/286",
+          "view_count": 291,
+          "chat_count": 1
+        },
+        {
+          "key": "character:249",
+          "kind": "character",
+          "id": 249,
+          "name": "Jessica Park",
+          "url": "https://chat.global.toptoon.com/detail/character/249",
+          "view_count": 1280,
+          "chat_count": 1
+        },
+        {
+          "key": "character:10000157",
+          "kind": "character",
+          "id": 10000157,
+          "name": "Ji-yeun Gil",
+          "url": "https://chat.global.toptoon.com/detail/character/10000157",
+          "view_count": 538,
+          "chat_count": 99
+        },
+        {
+          "key": "character:182",
+          "kind": "character",
+          "id": 182,
+          "name": "Julia Lee",
+          "url": "https://chat.global.toptoon.com/detail/character/182",
+          "view_count": 269,
+          "chat_count": 3
+        },
+        {
+          "key": "character:229",
+          "kind": "character",
+          "id": 229,
+          "name": "Jung-won Yoo",
+          "url": "https://chat.global.toptoon.com/detail/character/229",
+          "view_count": 721,
+          "chat_count": 32
+        },
+        {
+          "key": "character:226",
+          "kind": "character",
+          "id": 226,
+          "name": "Melissa Lee",
+          "url": "https://chat.global.toptoon.com/detail/character/226",
+          "view_count": 445,
+          "chat_count": 2
+        },
+        {
+          "key": "character:10000116",
+          "kind": "character",
+          "id": 10000116,
+          "name": "Mi-ae Kang",
+          "url": "https://chat.global.toptoon.com/detail/character/10000116",
+          "view_count": 158,
+          "chat_count": 4
+        },
+        {
+          "key": "character:10000185",
+          "kind": "character",
+          "id": 10000185,
+          "name": "Mi-jeong Ahn",
+          "url": "https://chat.global.toptoon.com/detail/character/10000185",
+          "view_count": 423,
+          "chat_count": 76
+        },
+        {
+          "key": "character:99",
+          "kind": "character",
+          "id": 99,
+          "name": "Mi-kyung Cho",
+          "url": "https://chat.global.toptoon.com/detail/character/99",
+          "view_count": 438,
+          "chat_count": 11
+        },
+        {
+          "key": "character:270",
+          "kind": "character",
+          "id": 270,
+          "name": "Min-joo Cho",
+          "url": "https://chat.global.toptoon.com/detail/character/270",
+          "view_count": 204,
+          "chat_count": 3
+        },
+        {
+          "key": "content:165",
+          "kind": "content",
+          "id": 165,
+          "name": "My Girlfriend Is a Twin",
+          "url": "https://chat.global.toptoon.com/detail/content/165",
+          "view_count": 766,
+          "chat_count": 226
+        },
+        {
+          "key": "content:154",
+          "kind": "content",
+          "id": 154,
+          "name": "My Girlfriend’s Corruption",
+          "url": "https://chat.global.toptoon.com/detail/content/154",
+          "view_count": 288,
+          "chat_count": 18
+        },
+        {
+          "key": "character:10000201",
+          "kind": "character",
+          "id": 10000201,
+          "name": "My Heart Is Still Yours",
+          "url": "https://chat.global.toptoon.com/detail/character/10000201",
+          "view_count": 293,
+          "chat_count": 91
+        },
+        {
+          "key": "content:143",
+          "kind": "content",
+          "id": 143,
+          "name": "November 11. I’ll Be Waiting in the Student Council Room",
+          "url": "https://chat.global.toptoon.com/detail/content/143",
+          "view_count": 385,
+          "chat_count": 2
+        },
+        {
+          "key": "content:168",
+          "kind": "content",
+          "id": 168,
+          "name": "SET UP",
+          "url": "https://chat.global.toptoon.com/detail/content/168",
+          "view_count": 826,
+          "chat_count": 154
+        },
+        {
+          "key": "character:268",
+          "kind": "character",
+          "id": 268,
+          "name": "Sarah Joo",
+          "url": "https://chat.global.toptoon.com/detail/character/268",
+          "view_count": 513,
+          "chat_count": 1
+        },
+        {
+          "key": "character:10000005",
+          "kind": "character",
+          "id": 10000005,
+          "name": "Se-ah Cha",
+          "url": "https://chat.global.toptoon.com/detail/character/10000005",
+          "view_count": 157,
+          "chat_count": 1
+        },
+        {
+          "key": "character:265",
+          "kind": "character",
+          "id": 265,
+          "name": "Seo-hyun Han",
+          "url": "https://chat.global.toptoon.com/detail/character/265",
+          "view_count": 1912,
+          "chat_count": 1
+        },
+        {
+          "key": "character:10000132",
+          "kind": "character",
+          "id": 10000132,
+          "name": "Seo-rin Cha",
+          "url": "https://chat.global.toptoon.com/detail/character/10000132",
+          "view_count": 574,
+          "chat_count": 80
+        },
+        {
+          "key": "character:10000080",
+          "kind": "character",
+          "id": 10000080,
+          "name": "Seon-gyeong Lee",
+          "url": "https://chat.global.toptoon.com/detail/character/10000080",
+          "view_count": 183,
+          "chat_count": 6
+        },
+        {
+          "key": "content:109",
+          "kind": "content",
+          "id": 109,
+          "name": "Sex Slave Trainer of the Apocalypse",
+          "url": "https://chat.global.toptoon.com/detail/content/109",
+          "view_count": 259,
+          "chat_count": 1
+        },
+        {
+          "key": "content:172",
+          "kind": "content",
+          "id": 172,
+          "name": "So-eun",
+          "url": "https://chat.global.toptoon.com/detail/content/172",
+          "view_count": 405,
+          "chat_count": 129
+        },
+        {
+          "key": "character:10000107",
+          "kind": "character",
+          "id": 10000107,
+          "name": "Song-hee Bae",
+          "url": "https://chat.global.toptoon.com/detail/character/10000107",
+          "view_count": 695,
+          "chat_count": 81
+        },
+        {
+          "key": "character:97",
+          "kind": "character",
+          "id": 97,
+          "name": "Su-min Cha",
+          "url": "https://chat.global.toptoon.com/detail/character/97",
+          "view_count": 663,
+          "chat_count": 41
+        },
+        {
+          "key": "character:10000145",
+          "kind": "character",
+          "id": 10000145,
+          "name": "Su-yeon Go",
+          "url": "https://chat.global.toptoon.com/detail/character/10000145",
+          "view_count": 282,
+          "chat_count": 56
+        },
+        {
+          "key": "character:100",
+          "kind": "character",
+          "id": 100,
+          "name": "Sun-yeong Ahn",
+          "url": "https://chat.global.toptoon.com/detail/character/100",
+          "view_count": 943,
+          "chat_count": 13
+        },
+        {
+          "key": "character:93",
+          "kind": "character",
+          "id": 93,
+          "name": "Suzy Han",
+          "url": "https://chat.global.toptoon.com/detail/character/93",
+          "view_count": 381,
+          "chat_count": 12
+        },
+        {
+          "key": "content:161",
+          "kind": "content",
+          "id": 161,
+          "name": "Taming a Female Delinquent",
+          "url": "https://chat.global.toptoon.com/detail/content/161",
+          "view_count": 287,
+          "chat_count": 87
+        },
+        {
+          "key": "content:120",
+          "kind": "content",
+          "id": 120,
+          "name": "The Ladies Are SOLO",
+          "url": "https://chat.global.toptoon.com/detail/content/120",
+          "view_count": 673,
+          "chat_count": 13
+        },
+        {
+          "key": "content:148",
+          "kind": "content",
+          "id": 148,
+          "name": "The Naughty Notebook",
+          "url": "https://chat.global.toptoon.com/detail/content/148",
+          "view_count": 296,
+          "chat_count": 1
+        },
+        {
+          "key": "character:258",
+          "kind": "character",
+          "id": 258,
+          "name": "Yara Ko",
+          "url": "https://chat.global.toptoon.com/detail/character/258",
+          "view_count": 1151,
+          "chat_count": 5
+        },
+        {
+          "key": "character:10000197",
+          "kind": "character",
+          "id": 10000197,
+          "name": "Ye-seul Kang",
+          "url": "https://chat.global.toptoon.com/detail/character/10000197",
+          "view_count": 458,
+          "chat_count": 86
+        },
+        {
+          "key": "character:10000202",
+          "kind": "character",
+          "id": 10000202,
+          "name": "Yu-jin Seo",
+          "url": "https://chat.global.toptoon.com/detail/character/10000202",
+          "view_count": 156,
+          "chat_count": 35
+        },
+        {
+          "key": "character:10000183",
+          "kind": "character",
+          "id": 10000183,
+          "name": "Yu-ri Koh",
+          "url": "https://chat.global.toptoon.com/detail/character/10000183",
+          "view_count": 151,
+          "chat_count": 27
+        }
+      ],
+      "totals": {
+        "view_count": 33123,
+        "chat_count": 2470,
+        "observed_items": 52
+      }
     }
   ],
-  "updated_at": "2026-12-23T01:57:38.327147Z",
+  "updated_at": "2026-12-24T02:09:04.094832Z",
   "tracker_totals": [
     {
       "captured_at": "2026-08-22T12:00:00+09:00",
