@@ -66740,9 +66740,155 @@
         "chat_count": 431,
         "observed_items": 15
       }
+    },
+    {
+      "captured_at": "2026-12-30T02:20:51.828707Z",
+      "captured_kst": "2026-12-30 11:20 KST",
+      "items": [
+        {
+          "key": "character:10000243",
+          "kind": "character",
+          "id": 10000243,
+          "name": "괴담 호텔 탈출기",
+          "url": "https://chat.toptoon.com/detail/character/10000243",
+          "view_count": 198,
+          "chat_count": 3
+        },
+        {
+          "key": "character:10000223",
+          "kind": "character",
+          "id": 10000223,
+          "name": "김소이",
+          "url": "https://chat.toptoon.com/detail/character/10000223",
+          "view_count": 1380,
+          "chat_count": 62
+        },
+        {
+          "key": "character:10000222",
+          "kind": "character",
+          "id": 10000222,
+          "name": "도예린",
+          "url": "https://chat.toptoon.com/detail/character/10000222",
+          "view_count": 1242,
+          "chat_count": 36
+        },
+        {
+          "key": "character:10000256",
+          "kind": "character",
+          "id": 10000256,
+          "name": "뒷골목 님프의 도시",
+          "url": "https://chat.toptoon.com/detail/character/10000256",
+          "view_count": 1033,
+          "chat_count": 6
+        },
+        {
+          "key": "character:10000251",
+          "kind": "character",
+          "id": 10000251,
+          "name": "랭커들이 집착하는 편돌이가 되었다",
+          "url": "https://chat.toptoon.com/detail/character/10000251",
+          "view_count": 454,
+          "chat_count": 6
+        },
+        {
+          "key": "character:10000216",
+          "kind": "character",
+          "id": 10000216,
+          "name": "서다온",
+          "url": "https://chat.toptoon.com/detail/character/10000216",
+          "view_count": 1410,
+          "chat_count": 79
+        },
+        {
+          "key": "character:10000254",
+          "kind": "character",
+          "id": 10000254,
+          "name": "아카데미 사기 룬을 얻었다",
+          "url": "https://chat.toptoon.com/detail/character/10000254",
+          "view_count": 630,
+          "chat_count": 17
+        },
+        {
+          "key": "character:10000255",
+          "kind": "character",
+          "id": 10000255,
+          "name": "안심하세요, 평범한 산적입니다.",
+          "url": "https://chat.toptoon.com/detail/character/10000255",
+          "view_count": 572,
+          "chat_count": 8
+        },
+        {
+          "key": "character:10000219",
+          "kind": "character",
+          "id": 10000219,
+          "name": "오예지",
+          "url": "https://chat.toptoon.com/detail/character/10000219",
+          "view_count": 2369,
+          "chat_count": 113
+        },
+        {
+          "key": "character:10000206",
+          "kind": "character",
+          "id": 10000206,
+          "name": "윤보리",
+          "url": "https://chat.toptoon.com/detail/character/10000206",
+          "view_count": 2684,
+          "chat_count": 117
+        },
+        {
+          "key": "character:10000250",
+          "kind": "character",
+          "id": 10000250,
+          "name": "임프 줍고 대마법사",
+          "url": "https://chat.toptoon.com/detail/character/10000250",
+          "view_count": 117,
+          "chat_count": 0
+        },
+        {
+          "key": "character:10000245",
+          "kind": "character",
+          "id": 10000245,
+          "name": "재앙급 진조는 방구석에서 꿀 빱니다",
+          "url": "https://chat.toptoon.com/detail/character/10000245",
+          "view_count": 384,
+          "chat_count": 5
+        },
+        {
+          "key": "character:10000247",
+          "kind": "character",
+          "id": 10000247,
+          "name": "최약 기사는 던전 한정 소드마스터가 되었다",
+          "url": "https://chat.toptoon.com/detail/character/10000247",
+          "view_count": 199,
+          "chat_count": 0
+        },
+        {
+          "key": "character:10000244",
+          "kind": "character",
+          "id": 10000244,
+          "name": "헌터갤러리의 국가권력급 기계공주",
+          "url": "https://chat.toptoon.com/detail/character/10000244",
+          "view_count": 208,
+          "chat_count": 2
+        },
+        {
+          "key": "character:10000253",
+          "kind": "character",
+          "id": 10000253,
+          "name": "히로인들을 배신하는 흑막이 되었다",
+          "url": "https://chat.toptoon.com/detail/character/10000253",
+          "view_count": 223,
+          "chat_count": 2
+        }
+      ],
+      "totals": {
+        "view_count": 13103,
+        "chat_count": 456,
+        "observed_items": 15
+      }
     }
   ],
-  "updated_at": "2026-12-29T04:05:08.967249Z",
+  "updated_at": "2026-12-30T02:20:51.828707Z",
   "market": "kr",
   "tracker_totals": [
     {
